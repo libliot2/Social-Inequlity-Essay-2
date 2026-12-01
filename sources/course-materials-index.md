@@ -1,0 +1,34 @@
+# Course materials and assignment index
+
+The cited slide number is the one-based PDF page in the supplied deck. Use PDF pages for W10 because several slides have no visible number. The W10 file labels itself **W10. Technology and Social Orders** on PDF p. 3. **Lecture 12, slide 2** reviews that topic as **Lecture 11 – Technology and Social Orders**. Both labels refer to the same course topic in these materials.
+
+## Verified assignment requirements
+
+I compared both five-page copies of `UCUG3801 2026Fall_Essay2_TopicsInstructions-2`. The newer copy ends in `(2).pdf`. The core requirements below appear in both versions.
+
+| Handout page | Requirement or interpretation |
+| --- | --- |
+| 1 | Due **4 December 2026**. Body maximum two pages with 12-point font, 1.5 line spacing and reasonable margins. Use course concepts and literature to explain a future trend. |
+| 3 | **Task C** asks whether substantial labor-market integration of AI will enlarge, limit or restructure income inequality, and through which mechanisms. It suggests Marx on labor, surplus and class power, Weber on credentials, skills and exclusionary mechanisms, and Digital Inequality. |
+| 4 | Give a clear directional stance, integrate evidence, and acknowledge and respond critically to at least one alternative. Include a reference list and use a consistent citation style. References, AI reflection and figures are outside the two-page cap on this page. No named citation style or numerical body word limit is specified. The first generic rubric bullet mentions gender, which is the subject of Task A. This project follows the specific Task C instructions on p. 3. |
+| 4 | Scoring out of 100: use of theory 30, argument quality 25, examples/evidence 20, critical engagement 15, clarity/formatting 10. The older copy explicitly frames AI as a thinking aid and reserves submitted prose for the student. The newer copy omits that separate policy passage. |
+| 5 | Optional 150–200-word AI reflection. If included, explain one idea AI helped clarify and one suggestion you rejected and why. |
+
+## Course source inventory
+
+| Source and page count | Verified locations and relevance |
+| --- | --- |
+| **L1** · `UCUG3801_lect 1_2026Fall_updated.pdf` · 22 | Slides 3–5 define inequality, stratification and class. Slide 7 lists income and wealth as separate dimensions and introduces inequality measures. Slide 8 maps top-10% income shares with its own pension/transfer convention. Slides 10–11 graph income shares and slide 12 graphs wealth shares. Slides 14–15 show other forms of inequality; retain p. 14 for unequal educational opportunities if needed. |
+| **L2** · `UCUG3801_lect 2_2026Fall.pdf` · 50 | Slides 13–14 explain means and relations of production via the base/superstructure diagram and discuss ownership. Slides 17–18 cover Marxian classes, exploitation and surplus value. Slides 22–27 cover Wright, with the property/authority/skill matrices on 25–26 and contradictory locations on 27. Slides 33–34 ground Weber’s class situation, market opportunities, life chances and skills; status and party are developed on 35 and 37. |
+| **L3** · `UCUG3801_lect 3_2026Fall.pdf` · 59 | Slide 4 is the Blau–Duncan path diagram, 11–12 address structural/family resources, 13 compares big-class and micro-class reproduction, and 14 defines human capital. Slides 36 and 38 give MMI and EMI, respectively, as education-specific arguments available for an analogy. |
+| **L4** · `UCUG3801_lect 4_2026Fall_updated.pdf` · 41 | Slides 17–18 distinguish absolute, relative and structural mobility; 29–31 plot intergenerational associations; 32–38 show the unsettled debate over returns to skills and positional power in China’s market transition. Context for institutional change. |
+| **L5** · `UCUG3801_lect 5_2026Fall.pdf` · 37 | Slide 2 introduces Gini and the Lorenz curve. Slide 4 juxtaposes income shares and wealth/income ratios. Slide 5 distinguishes asset stocks, capital returns and income flows. Slides 6–7 discuss Piketty’s distribution argument. Cite p. 5 for definitions. The AI-specific prediction needs separate support. |
+| **L7 reading** · `L7-race-HHRG-117-JU10-2021_HowRacismCreatedChinaTown (1).pdf` · 13 | Braden Goyette’s article on anti-Chinese violence, immigration and labor exclusion, and later neighborhood change. PDF pp. 1–5 introduce the historical and legal mechanisms alongside photographs. Background on structural exclusion. |
+| **L8** · `UCUG3801_lect 8_Gender_mz_202627Fall_L02_short (1).pdf` · 60 | Slides 39–44 graph and discuss labor-force participation, wage gaps and occupational segregation, including the measures on 40–43. Slide 48 mentions discrimination and bargaining in employment. Relevant if a gender-specific AI adoption result is used. |
+| **L9** · `UCUG3801_lect 9_FamilyChildren_2026Fall_mz_L02Short.pdf` · 43 | Slides 27–28 chart family and class gradients. Slides 33–35 visualize intergenerational transmission and early SES gaps. Slides 38–41 discuss economic resources and class differences in childrearing. Context for the formation of human capital. |
+| **W10** · `UCUG3801_lect 10_DigitalInequality_202526Spring_short.pdf` · 56 | Slides 6, 8 and 12 connect technology, adoption and institutional change. Slides 14–17 use historical visuals and explain digital-platform production, algorithmic coordination and data inputs. Slides 27–32 cover digital technology and the access divide. Slide 33 shows van Dijk’s recursive model, 35 Heeks’s digital divide schematic and the five course dimensions, 36 and 39 exclusion versus adverse inclusion, 37–38 appropriation and outcomes. Slides 50–53 raise AI/class and labor-market possibilities, with differential access, literacy and task-level productivity on 52. Slides 54–55 are an exercise and scenarios table. |
+| **L12** · `UCUG3801_lect 12_Policies_202627Fall_L02.pdf` · 45 | Slide 2 preserves the alternate lecture label. Slide 9 compares wages and discusses inequality across societies. Slides 20–23 cover the welfare state and taxation, including Finland and U.S. tax-band tables on 22–23. Slides 30–31 recap fiscal and employer-related instruments and depict the poverty cycle and structural interventions. |
+
+## Archived research reports
+
+The [original Deep Research](original-deep-research.md) and [supplementary audit](course-alignment-audit.md) preserve the supplied Markdown. Their conversation-specific citation markers may not resolve on GitHub. The original report’s account of incomplete course access and the audit’s account of missing earlier research describe their earlier runs. Both reports and the course files listed above were available for this synthesis. Follow the [evidence map](../research/evidence-map.md) and [annotated bibliography](../research/annotated-bibliography.md) for current conclusions and URLs.
